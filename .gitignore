@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Credentials / local state (NEVER commit)
+.workbuddy2api/
+.workbuddy/
+accounts/
+account-*.json
+index.json
+token-history*.sqlite*
+*.info
+auth.json
+*.token
+
+# Local configs with absolute paths
+*.local.toml
+*.local.json
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
